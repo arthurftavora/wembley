@@ -1,0 +1,313 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Consulta – Nova Convenção do Condomínio</title>
+  <style>
+    :root { --bg:#0b0d10; --card:#12161b; --ink:#e7eef7; --muted:#a8b3c7; --accent:#4da3ff; }
+    * { box-sizing: border-box; }
+    body { margin: 0; font-family: system-ui, -apple-system, Segoe UI, Roboto, Ubuntu, Cantarell, 'Helvetica Neue', Arial, 'Noto Sans', 'Apple Color Emoji', 'Segoe UI Emoji', 'Segoe UI Symbol'; background: var(--bg); color: var(--ink); }
+    .wrap { max-width: 980px; margin: 40px auto; padding: 0 20px; }
+    header { margin-bottom: 24px; }
+    h1 { font-size: 28px; margin: 0 0 6px; }
+    p.lead { color: var(--muted); margin: 0 0 20px; }
+    .note { font-size: 14px; color: var(--muted); margin-bottom: 24px; }
+    section { background: var(--card); border: 1px solid rgba(255,255,255,0.06); border-radius: 16px; padding: 18px; margin-bottom: 16px; }
+    section h2 { font-size: 18px; margin: 0 0 8px; color: var(--accent); }
+    .question { padding: 12px 12px; border-radius: 12px; }
+    .question + .question { border-top: 1px dashed rgba(255,255,255,0.08); }
+    .q { margin: 0 0 8px; font-weight: 600; }
+    .options { display: flex; flex-wrap: wrap; gap: 14px 18px; align-items: center; }
+    label { display: inline-flex; align-items: center; gap: 8px; cursor: pointer; }
+    input[type="text"].outro-input { min-width: 260px; padding: 8px 10px; border-radius: 10px; border: 1px solid rgba(255,255,255,0.16); background: #0e1217; color: var(--ink); }
+    .footer { display: flex; gap: 10px; margin-top: 20px; }
+    button { padding: 10px 14px; border-radius: 12px; background: var(--accent); color: #001; border: none; font-weight: 700; cursor: pointer; }
+    button.secondary { background: transparent; color: var(--ink); border: 1px solid rgba(255,255,255,0.16); }
+    .small { font-size: 12px; color: var(--muted); }
+    @media print { .footer, .note { display:none; } section { break-inside: avoid; } body { background:#fff; color:#000; } section { background:#fff; border-color:#ddd; } }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <h1>Consulta – Nova Convenção do Condomínio</h1>
+      <p class="lead">Selecione uma opção por pergunta. Se marcar “Outro”, descreva no campo de texto.</p>
+      <div class="note">Dica: este HTML serve para apresentação/impressão ou coleta simples. Para votação oficial, registre em ata e/ou replique no Google Forms.</div>
+    </header>
+
+    <!-- ESTRUTURA & REGRAS GERAIS -->
+    <section>
+      <h2>Estrutura & Regras Gerais</h2>
+
+      <div class="question">
+        <p class="q">1) Atualizar a convenção conforme legislação atual (Código Civil + Lei do Condomínio)?</p>
+        <div class="options" data-q="q1">
+          <label><input type="checkbox" name="q1" value="Sim">Sim</label>
+          <label><input type="checkbox" name="q1" value="Não">Não</label>
+          <label><input type="checkbox" name="q1" value="Outro" class="outro-toggle">Outro</label>
+          <input type="text" class="outro-input" placeholder="Especifique..." hidden>
+        </div>
+      </div>
+
+      <div class="question">
+        <p class="q">2) Incluir regras claras sobre uso de áreas comuns (terraço, garagem, play etc.)?</p>
+        <div class="options" data-q="q2">
+          <label><input type="checkbox" name="q2" value="Sim">Sim</label>
+          <label><input type="checkbox" name="q2" value="Não">Não</label>
+          <label><input type="checkbox" name="q2" value="Outro" class="outro-toggle">Outro</label>
+          <input type="text" class="outro-input" placeholder="Especifique..." hidden>
+        </div>
+      </div>
+
+      <div class="question">
+        <p class="q">3) Regras para comunicação oficial do condomínio (WhatsApp, e-mail, plataforma online)?</p>
+        <div class="options" data-q="q3">
+          <label><input type="checkbox" name="q3" value="Sim">Sim</label>
+          <label><input type="checkbox" name="q3" value="Não">Não</label>
+          <label><input type="checkbox" name="q3" value="Outro" class="outro-toggle">Outro</label>
+          <input type="text" class="outro-input" placeholder="Especifique..." hidden>
+        </div>
+      </div>
+    </section>
+
+    <!-- FINANCEIRO -->
+    <section>
+      <h2>Financeiro</h2>
+
+      <div class="question">
+        <p class="q">4) Regras mais claras para atraso da taxa condominial (multas e juros)?</p>
+        <div class="options" data-q="q4">
+          <label><input type="checkbox" name="q4" value="Sim">Sim</label>
+          <label><input type="checkbox" name="q4" value="Não">Não</label>
+          <label><input type="checkbox" name="q4" value="Outro" class="outro-toggle">Outro</label>
+          <input type="text" class="outro-input" placeholder="Especifique..." hidden>
+        </div>
+      </div>
+
+      <div class="question">
+        <p class="q">5) Rateios extraordinários apenas com aprovação em assembleia?</p>
+        <div class="options" data-q="q5">
+          <label><input type="checkbox" name="q5" value="Sim">Sim</label>
+          <label><input type="checkbox" name="q5" value="Não">Não</label>
+          <label><input type="checkbox" name="q5" value="Outro" class="outro-toggle">Outro</label>
+          <input type="text" class="outro-input" placeholder="Especifique..." hidden>
+        </div>
+      </div>
+
+      <div class="question">
+        <p class="q">6) Fundo de reserva mínimo obrigatório (ex.: 5% do orçamento anual)?</p>
+        <div class="options" data-q="q6">
+          <label><input type="checkbox" name="q6" value="Sim">Sim</label>
+          <label><input type="checkbox" name="q6" value="Não">Não</label>
+          <label><input type="checkbox" name="q6" value="Outro" class="outro-toggle">Outro</label>
+          <input type="text" class="outro-input" placeholder="Especifique..." hidden>
+        </div>
+      </div>
+    </section>
+
+    <!-- ESTRUTURA FÍSICA & SUSTENTABILIDADE -->
+    <section>
+      <h2>Estrutura Física & Sustentabilidade</h2>
+
+      <div class="question">
+        <p class="q">7) Instalação de energia solar (condicionada à viabilidade técnica/financeira)?</p>
+        <div class="options" data-q="q7">
+          <label><input type="checkbox" name="q7" value="Sim">Sim</label>
+          <label><input type="checkbox" name="q7" value="Não">Não</label>
+          <label><input type="checkbox" name="q7" value="Outro" class="outro-toggle">Outro</label>
+          <input type="text" class="outro-input" placeholder="Especifique..." hidden>
+        </div>
+      </div>
+
+      <div class="question">
+        <p class="q">8) Regras para carregamento de bicicletas e carros elétricos?</p>
+        <div class="options" data-q="q8">
+          <label><input type="checkbox" name="q8" value="Sim">Sim</label>
+          <label><input type="checkbox" name="q8" value="Não">Não</label>
+          <label><input type="checkbox" name="q8" value="Outro" class="outro-toggle">Outro</label>
+          <input type="text" class="outro-input" placeholder="Especifique..." hidden>
+        </div>
+      </div>
+
+      <div class="question">
+        <p class="q">9) Regras para obras em unidades (horários, barulho, segurança)?</p>
+        <div class="options" data-q="q9">
+          <label><input type="checkbox" name="q9" value="Sim">Sim</label>
+          <label><input type="checkbox" name="q9" value="Não">Não</label>
+          <label><input type="checkbox" name="q9" value="Outro" class="outro-toggle">Outro</label>
+          <input type="text" class="outro-input" placeholder="Especifique..." hidden>
+        </div>
+      </div>
+
+      <div class="question">
+        <p class="q">10) Regulamentar uso do terraço (festas, churrasco, lazer infantil)?</p>
+        <div class="options" data-q="q10">
+          <label><input type="checkbox" name="q10" value="Sim">Sim</label>
+          <label><input type="checkbox" name="q10" value="Não">Não</label>
+          <label><input type="checkbox" name="q10" value="Outro" class="outro-toggle">Outro</label>
+          <input type="text" class="outro-input" placeholder="Especifique..." hidden>
+        </div>
+      </div>
+
+      <div class="question">
+        <p class="q">11) O play (hoje usado como garagem) deve voltar a ser área infantil?</p>
+        <div class="options" data-q="q11">
+          <label><input type="checkbox" name="q11" value="Sim">Sim</label>
+          <label><input type="checkbox" name="q11" value="Não">Não</label>
+          <label><input type="checkbox" name="q11" value="Outro" class="outro-toggle">Outro</label>
+          <input type="text" class="outro-input" placeholder="Especifique..." hidden>
+        </div>
+      </div>
+    </section>
+
+    <!-- SEGURANÇA & CONVIVÊNCIA -->
+    <section>
+      <h2>Segurança & Convivência</h2>
+
+      <div class="question">
+        <p class="q">12) Regras específicas para uso da garagem (carros, motos, bicicletas)?</p>
+        <div class="options" data-q="q12">
+          <label><input type="checkbox" name="q12" value="Sim">Sim</label>
+          <label><input type="checkbox" name="q12" value="Não">Não</label>
+          <label><input type="checkbox" name="q12" value="Outro" class="outro-toggle">Outro</label>
+          <input type="text" class="outro-input" placeholder="Especifique..." hidden>
+        </div>
+      </div>
+
+      <div class="question">
+        <p class="q">13) Instalação/expansão do sistema de câmeras de segurança?</p>
+        <div class="options" data-q="q13">
+          <label><input type="checkbox" name="q13" value="Sim">Sim</label>
+          <label><input type="checkbox" name="q13" value="Não">Não</label>
+          <label><input type="checkbox" name="q13" value="Outro" class="outro-toggle">Outro</label>
+          <input type="text" class="outro-input" placeholder="Especifique..." hidden>
+        </div>
+      </div>
+
+      <div class="question">
+        <p class="q">14) Regras sobre pets nas áreas comuns?</p>
+        <div class="options" data-q="q14">
+          <label><input type="checkbox" name="q14" value="Sim">Sim</label>
+          <label><input type="checkbox" name="q14" value="Não">Não</label>
+          <label><input type="checkbox" name="q14" value="Outro" class="outro-toggle">Outro</label>
+          <input type="text" class="outro-input" placeholder="Especifique..." hidden>
+        </div>
+      </div>
+
+      <div class="question">
+        <p class="q">15) Horários de silêncio mais claros (ex.: 22h–8h)?</p>
+        <div class="options" data-q="q15">
+          <label><input type="checkbox" name="q15" value="Sim">Sim</label>
+          <label><input type="checkbox" name="q15" value="Não">Não</label>
+          <label><input type="checkbox" name="q15" value="Outro" class="outro-toggle">Outro</label>
+          <input type="text" class="outro-input" placeholder="Especifique..." hidden>
+        </div>
+      </div>
+    </section>
+
+    <!-- INOVAÇÃO & TRANSPARÊNCIA -->
+    <section>
+      <h2>Inovação & Transparência</h2>
+
+      <div class="question">
+        <p class="q">16) Assembleias virtuais com mesmo valor legal das presenciais?</p>
+        <div class="options" data-q="q16">
+          <label><input type="checkbox" name="q16" value="Sim">Sim</label>
+          <label><input type="checkbox" name="q16" value="Não">Não</label>
+          <label><input type="checkbox" name="q16" value="Outro" class="outro-toggle">Outro</label>
+          <input type="text" class="outro-input" placeholder="Especifique..." hidden>
+        </div>
+      </div>
+
+      <div class="question">
+        <p class="q">17) Votações por plataforma digital segura?</p>
+        <div class="options" data-q="q17">
+          <label><input type="checkbox" name="q17" value="Sim">Sim</label>
+          <label><input type="checkbox" name="q17" value="Não">Não</label>
+          <label><input type="checkbox" name="q17" value="Outro" class="outro-toggle">Outro</label>
+          <input type="text" class="outro-input" placeholder="Especifique..." hidden>
+        </div>
+      </div>
+
+      <div class="question">
+        <p class="q">18) Acesso digital ao balanço financeiro mensal?</p>
+        <div class="options" data-q="q18">
+          <label><input type="checkbox" name="q18" value="Sim">Sim</label>
+          <label><input type="checkbox" name="q18" value="Não">Não</label>
+          <label><input type="checkbox" name="q18" value="Outro" class="outro-toggle">Outro</label>
+          <input type="text" class="outro-input" placeholder="Especifique..." hidden>
+        </div>
+      </div>
+    </section>
+
+    <!-- SUGESTÕES ABERTAS -->
+    <section>
+      <h2>Sugestões</h2>
+      <div class="question">
+        <p class="q">19) Qual outra melhoria você considera importante para o condomínio?</p>
+        <input type="text" name="sugestao" placeholder="Descreva sua sugestão" style="width:100%; padding:12px; border-radius:12px; border:1px solid rgba(255,255,255,0.16); background:#0e1217; color:var(--ink)">
+      </div>
+    </section>
+
+    <div class="footer">
+      <button type="button" onclick="window.print()">Imprimir / Salvar em PDF</button>
+      <button type="button" class="secondary" onclick="exportarJSON()">Exportar respostas (JSON)</button>
+      <span class="small">*Exporta apenas o que estiver selecionado/preenchido nesta página.</span>
+    </div>
+  </div>
+
+  <script>
+    // Comportamento "exclusivo" por pergunta (simula rádio usando checkbox)
+    document.querySelectorAll('.options').forEach(group => {
+      const refreshOutro = () => {
+        const outroCb = group.querySelector('.outro-toggle');
+        const outroIn = group.querySelector('.outro-input');
+        if (outroCb && outroIn) outroIn.hidden = !outroCb.checked;
+      };
+
+      group.addEventListener('change', (e) => {
+        const t = e.target;
+        if (t.matches('input[type="checkbox"]') && t.name) {
+          if (t.checked) {
+            group.querySelectorAll(`input[type="checkbox"][name="${t.name}"]`).forEach(cb => {
+              if (cb !== t) cb.checked = false;
+            });
+          }
+          refreshOutro();
+        }
+      });
+
+      // Estado inicial
+      refreshOutro();
+    });
+
+    // Exporta respostas em JSON (útil para registro básico)
+    function exportarJSON() {
+      const data = {};
+      document.querySelectorAll('.options').forEach(group => {
+        const name = group.querySelector('input[type="checkbox"]').name;
+        const checked = group.querySelector('input[type="checkbox"]:checked');
+        if (checked) {
+          let value = checked.value;
+          const outroCb = group.querySelector('.outro-toggle');
+          const outroIn = group.querySelector('.outro-input');
+          if (outroCb && outroCb.checked && outroIn && outroIn.value.trim()) {
+            value = `Outro: ${outroIn.value.trim()}`;
+          }
+          data[name] = value;
+        }
+      });
+      const sugestao = document.querySelector('input[name="sugestao"]').value.trim();
+      if (sugestao) data['sugestao'] = sugestao;
+
+      const blob = new Blob([JSON.stringify(data, null, 2)], { type: 'application/json' });
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement('a');
+      a.href = url; a.download = 'respostas-convencao.json';
+      a.click();
+      URL.revokeObjectURL(url);
+    }
+  </script>
+</body>
+</html>
